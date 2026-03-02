@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large database file 
+data/inventory.db
+
+# Optional: ignore system files
+.DS_Store
+Thumbs.db
